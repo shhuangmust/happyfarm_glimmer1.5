@@ -1,3 +1,7 @@
+# happyfarm_glimmer1.5
+
+🌾 **線上試玩（GitHub Pages）：** https://shhuangmust.github.io/happyfarm_glimmer1.5/
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
